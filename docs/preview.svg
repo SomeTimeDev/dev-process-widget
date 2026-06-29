@@ -1,0 +1,72 @@
+<svg width="980" height="560" viewBox="0 0 980 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Dev Process Widget preview</title>
+  <desc id="desc">A dark floating desktop widget showing Python, Node, TypeScript, and AI developer processes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="980" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101827"/>
+      <stop offset="0.52" stop-color="#182237"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="120" y1="72" x2="860" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111C2E"/>
+      <stop offset="1" stop-color="#0A1020"/>
+    </linearGradient>
+    <filter id="shadow" x="82" y="42" width="816" height="494" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <rect width="980" height="560" rx="0" fill="url(#bg)"/>
+  <path d="M0 420C140 360 280 398 418 344C570 284 690 192 980 236V560H0V420Z" fill="#16243A"/>
+  <path d="M0 464C165 412 320 452 472 398C646 336 778 304 980 350V560H0V464Z" fill="#0F1A2C"/>
+
+  <g filter="url(#shadow)">
+    <rect x="120" y="72" width="740" height="416" rx="18" fill="url(#panel)" stroke="#52627A" stroke-opacity="0.55"/>
+    <rect x="144" y="96" width="692" height="368" rx="12" fill="#020817" fill-opacity="0.44" stroke="#26364D"/>
+
+    <text x="168" y="139" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700">Dev Processes</text>
+    <text x="728" y="136" text-anchor="end" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="15">8 shown • 10:42:59</text>
+    <rect x="742" y="110" width="72" height="30" rx="7" fill="#1D2A3F" stroke="#475569"/>
+    <text x="756" y="130" fill="#E5E7EB" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Refresh</text>
+
+    <rect x="168" y="166" width="646" height="38" rx="8" fill="#1E293B"/>
+    <text x="188" y="190" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">PID</text>
+    <text x="270" y="190" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Type</text>
+    <text x="398" y="190" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">CPU</text>
+    <text x="486" y="190" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">RAM</text>
+    <text x="586" y="190" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Command</text>
+
+    <g font-family="Cascadia Mono, Consolas, monospace" font-size="14">
+      <text x="188" y="237" fill="#E5E7EB">24112</text>
+      <text x="270" y="237" fill="#7DD3FC">Python</text>
+      <text x="404" y="237" fill="#E5E7EB">14.2%</text>
+      <text x="486" y="237" fill="#E5E7EB">512 MB</text>
+      <text x="586" y="237" fill="#CBD5E1">python -m uvicorn app:api</text>
+
+      <text x="188" y="281" fill="#E5E7EB">18732</text>
+      <text x="270" y="281" fill="#86EFAC">Node</text>
+      <text x="412" y="281" fill="#E5E7EB">6.8%</text>
+      <text x="486" y="281" fill="#E5E7EB">298 MB</text>
+      <text x="586" y="281" fill="#CBD5E1">node ./node_modules/vite</text>
+
+      <text x="188" y="325" fill="#E5E7EB">16904</text>
+      <text x="270" y="325" fill="#93C5FD">TypeScript</text>
+      <text x="412" y="325" fill="#E5E7EB">2.1%</text>
+      <text x="486" y="325" fill="#E5E7EB">174 MB</text>
+      <text x="586" y="325" fill="#CBD5E1">tsx watch src/index.ts</text>
+
+      <text x="188" y="369" fill="#E5E7EB">14328</text>
+      <text x="270" y="369" fill="#C084FC">AI</text>
+      <text x="412" y="369" fill="#E5E7EB">1.4%</text>
+      <text x="486" y="369" fill="#E5E7EB">1.8 GB</text>
+      <text x="586" y="369" fill="#CBD5E1">ollama serve</text>
+    </g>
+
+    <line x1="168" y1="256" x2="814" y2="256" stroke="#26364D"/>
+    <line x1="168" y1="300" x2="814" y2="300" stroke="#26364D"/>
+    <line x1="168" y1="344" x2="814" y2="344" stroke="#26364D"/>
+    <line x1="168" y1="388" x2="814" y2="388" stroke="#26364D"/>
+
+    <text x="168" y="430" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Top: Python PID 24112 • 14.2% CPU • shown RAM 2.8 GB</text>
+  </g>
+</svg>
